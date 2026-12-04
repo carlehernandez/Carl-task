@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Motors | Performance & Luxury Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">APEX<span>MOTORS</span></div>
+    <nav>
+      <a href="#inventory">Inventory</a>
+      <a href="#specs">Performance</a>
+      <button class="btn-primary" id="openBookingBtn">Book Test Drive</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="badge">2026 COLLECTION</p>
+      <h1>Precision Engineered. Track Proven.</h1>
+      <p class="subtitle">Explore curated hypercars, grand tourers, and electric performance vehicles.</p>
+      <a href="#inventory" class="btn-primary">Explore Lineup</a>
+    </div>
+  </section>
+
+  <section id="inventory" class="section">
+    <div class="section-header">
+      <h2>Featured Inventory</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="sport">Sport</button>
+        <button class="filter-btn" data-filter="electric">Electric</button>
+        <button class="filter-btn" data-filter="suv">Performance SUV</button>
+      </div>
+    </div>
+
+    <div class="car-grid" id="carGrid">
+      <article class="car-card" data-category="sport">
+        <div class="car-tag">Twin-Turbo V8</div>
+        <h3>Apex GT-R Coupe</h3>
+        <p class="specs">710 HP &bull; 0–60 in 2.8s &bull; 211 mph</p>
+        <div class="card-footer">
+          <span class="price">$245,000</span>
+          <button class="btn-outline book-car" data-car="Apex GT-R Coupe">Reserve</button>
+        </div>
+      </article>
+
+      <article class="car-card" data-category="electric">
+        <div class="car-tag">Tri-Motor AWD</div>
+        <h3>Volt RS Taycan</h3>
+        <p class="specs">938 HP &bull; 0–60 in 2.3s &bull; 340 mi range</p>
+        <div class="card-footer">
+          <span class="price">$189,500</span>
+          <button class="btn-outline book-car" data-car="Volt RS Taycan">Reserve</button>
+        </div>
+      </article>
+
+      <article class="car-card" data-category="suv">
+        <div class="car-tag">V8 Hybrid</div>
+        <h3>Strada Urus Evo</h3>
+        <p class="specs">789 HP &bull; 0–60 in 3.2s &bull; 194 mph</p>
+        <div class="card-footer">
+          <span class="price">$268,000</span>
+          <button class="btn-outline book-car" data-car="Strada Urus Evo">Reserve</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Test Drive Modal -->
+  <div class="modal" id="bookingModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h3>Schedule a Test Drive</h3>
+      <form id="bookingForm">
+        <label>Selected Vehicle</label>
+        <input type="text" id="selectedCar" value="Apex GT-R Coupe" readonly />
+        <label>Full Name</label>
+        <input type="text" placeholder="Alex Mercer" required />
+        <label>Email</label>
+        <input type="email" placeholder="alex@example.com" required />
+        <button type="submit" class="btn-primary full-width">Confirm Request</button>
+      </form>
+      <p class="confirmation" id="confirmMsg" hidden>Request received. A specialist will contact you shortly.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
